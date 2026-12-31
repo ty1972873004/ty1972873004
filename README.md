@@ -13,7 +13,8 @@
 后端工程师，10 年 Java / Spring Cloud 一线经验：做过认证授权、支付网关、数据同步、商城与运维平台。
 最近把精力放在 **AI 编程工具** 上——给 coding agent 出验收回执、把 Claude Code 装进口袋。
 
-- 正在做 **[agentverdict](https://github.com/ty1972873004/agentverdict)** —— AI coding agent 的验收回执：改了什么、有没有越界、凭什么说它能跑
+- 正在做 **[agentreceipt](https://github.com/ty1972873004/agentreceipt)** —— AI coding agent 的验收回执：改了什么、有没有越界、凭什么说它能跑，外加 token 与费用账单
+- 把它接进了 DeepSeek Harness：**[dsh-agentreceipt](https://github.com/ty1972873004/dsh-agentreceipt)** —— 每轮对话结束自动生成一张验收回执
 - 也在维护 **[pocketclaude](https://github.com/ty1972873004/pocketclaude)** —— 手机远程控制 Claude Code / OpenCode CLI
 - 沉淀了 **[spring-cloud-oauth2](https://github.com/ty1972873004/spring-cloud-oauth2)** —— Spring Cloud OAuth2 微服务认证授权脚手架
 
@@ -21,7 +22,8 @@
 
 | 项目 | 它解决什么问题 | 技术栈 |
 | :--- | :--- | :--- |
-| **[agentverdict](https://github.com/ty1972873004/agentverdict)** | 给 AI coding agent 的改动出一份十秒能读完的验收回执：改了什么、是否越界、验证了什么 | `TypeScript` `CLI` `GitHub Actions` |
+| **[agentreceipt](https://github.com/ty1972873004/agentreceipt)** | 给 AI coding agent 的改动出一份十秒能读完的验收回执：改了什么、是否越界、凭什么说它能跑、花了多少 token 与费用；支持 verify 复跑比对 | `TypeScript` `CLI` `GitHub Actions` |
+| **[dsh-agentreceipt](https://github.com/ty1972873004/dsh-agentreceipt)** | DeepSeek Harness 插件：每轮对话结束自动为这一轮生成验收回执并落盘 | `JavaScript` `DSH Plugin` `Cordis` |
 | **[pocketclaude](https://github.com/ty1972873004/pocketclaude)** | 装在口袋里的远程 AI 编程终端：Flutter 客户端 + Go Agent + 中继，扫码配对 | `Flutter` `Go` `E2E 加密` |
 | **[spring-cloud-oauth2](https://github.com/ty1972873004/spring-cloud-oauth2)** | Spring Cloud OAuth2 微服务认证授权脚手架：认证服务、资源服务、注册中心与 Feign 调用 token 传递示例 · ★ 6 | `Java` `Spring Cloud` `OAuth2` |
 | **[diagram](https://github.com/ty1972873004/diagram)** | 架构图 / 时序图 / 流程图的 draw.io 存档 | `draw.io` |
