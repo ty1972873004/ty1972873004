@@ -64,8 +64,8 @@
         <text x="24" y="74" fill="#5eead4">$ gh repo list --active</text>
         <text x="24" y="104" fill="#e2e8f0">agentverdict<tspan fill="#7c8aa0">   acceptance receipts for agents</tspan></text>
         <text x="24" y="130" fill="#e2e8f0">pocketclaude<tspan fill="#7c8aa0">   control CLI from your pocket</tspan></text>
-        <text x="24" y="156" fill="#e2e8f0">dsh-cuckoo<tspan fill="#7c8aa0">     capy models inside DSH</tspan></text>
-        <text x="24" y="182" fill="#e2e8f0">spring-cloud-oauth2<tspan fill="#7c8aa0">  auth in microservices</tspan></text>
+        <text x="24" y="156" fill="#e2e8f0">spring-cloud-oauth2<tspan fill="#7c8aa0">  auth in microservices</tspan></text>
+        <text x="24" y="182" fill="#e2e8f0">iodraw-files<tspan fill="#7c8aa0">    diagram file formats</tspan></text>
         <text x="24" y="208" fill="#5eead4">$<tspan fill="#475569"> </tspan><tspan fill="#475569">▌</tspan></text>
       </g>
     </g>
