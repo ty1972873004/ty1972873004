@@ -3,6 +3,7 @@
 </div>
 
 <p align="center">
+  <a href="https://ty1972873004.github.io"><img src="https://img.shields.io/badge/Homepage-ty1972873004.github.io-2dd4bf?style=flat-square" alt="Homepage" /></a>
   <a href="https://github.com/ty1972873004?tab=repositories"><img src="https://img.shields.io/badge/GitHub-ty1972873004-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=ty1972873004&style=flat-square&label=Profile%20views&color=6366f1" alt="Profile views" />
 </p>
