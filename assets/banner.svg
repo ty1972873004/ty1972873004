@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Trazen — Backend Engineer · Spring Cloud · AI Coding Tools">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/>
+      <stop offset="0.5" stop-color="#0c1328"/>
+      <stop offset="1" stop-color="#090e1c"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="0.6" stop-color="#a5f3fc"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1278" height="318" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect x="1" y="1" width="1278" height="318" fill="url(#bg)"/>
+    <rect x="1" y="1" width="1278" height="318" fill="url(#grid)"/>
+    <circle cx="1040" cy="20" r="300" fill="url(#glowTeal)">
+      <animate attributeName="cx" values="1040;980;1040" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="880" cy="330" r="260" fill="url(#glowViolet)">
+      <animate attributeName="cy" values="330;290;330" dur="18s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Left: identity -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+      <text x="72" y="96" font-size="19" fill="#5eead4">$ whoami</text>
+      <rect x="176" y="79" width="11" height="21" rx="2" fill="#5eead4">
+        <animate attributeName="opacity" values="1;1;0;0;1" dur="1.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="68" y="178" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="-2" fill="url(#nameGrad)">Trazen</text>
+    <rect x="72" y="202" width="64" height="4" rx="2" fill="url(#accent)"/>
+    <text x="72" y="244" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="500" fill="#cbd5e1">Backend Engineer · Spring Cloud · AI Coding Tools</text>
+    <text x="72" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#64748b">Java · TypeScript · Go · Flutter · building things that run</text>
+
+    <!-- Right: terminal -->
+    <g transform="translate(770, 50)">
+      <rect x="0" y="0" width="450" height="220" rx="16" fill="#0a1020" fill-opacity="0.94" stroke="#1e293b" stroke-width="1.5"/>
+      <circle cx="24" cy="22" r="5.5" fill="#f87171"/>
+      <circle cx="44" cy="22" r="5.5" fill="#fbbf24"/>
+      <circle cx="64" cy="22" r="5.5" fill="#34d399"/>
+      <text x="88" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b">trazen@github: ~</text>
+      <line x1="0" y1="42" x2="450" y2="42" stroke="#1e293b" stroke-width="1"/>
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5">
+        <text x="24" y="74" fill="#5eead4">$ gh repo list --active</text>
+        <text x="24" y="104" fill="#e2e8f0">agentverdict<tspan fill="#7c8aa0">   acceptance receipts for agents</tspan></text>
+        <text x="24" y="130" fill="#e2e8f0">pocketclaude<tspan fill="#7c8aa0">   control CLI from your pocket</tspan></text>
+        <text x="24" y="156" fill="#e2e8f0">dsh-cuckoo<tspan fill="#7c8aa0">     capy models inside DSH</tspan></text>
+        <text x="24" y="182" fill="#e2e8f0">spring-cloud-oauth2<tspan fill="#7c8aa0">  auth in microservices</tspan></text>
+        <text x="24" y="208" fill="#5eead4">$<tspan fill="#475569"> </tspan><tspan fill="#475569">▌</tspan></text>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1278" height="318" rx="22" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+</svg>
