@@ -11,12 +11,11 @@
 ## 你好，我是 Trazen
 
 后端工程师，10 年 Java / Spring Cloud 一线经验：做过认证授权、支付网关、数据同步、商城与运维平台。
-最近把精力放在 **AI 编程工具** 上——给 coding agent 出验收回执、把 Claude Code 装进口袋、把免费模型接进 DSH。
+最近把精力放在 **AI 编程工具** 上——给 coding agent 出验收回执、把 Claude Code 装进口袋。
 
 - 正在做 **[agentverdict](https://github.com/ty1972873004/agentverdict)** —— AI coding agent 的验收回执：改了什么、有没有越界、凭什么说它能跑
 - 也在维护 **[pocketclaude](https://github.com/ty1972873004/pocketclaude)** —— 手机远程控制 Claude Code / OpenCode CLI
-- DSH 插件 **[dsh-cuckoo](https://github.com/ty1972873004/dsh-cuckoo)** —— 多账号模型路由 + Cuko API 网关 + 内置管理面板
-- 沉淀了 **[spring-cloud-oauth2](https://github.com/ty1972873004/spring-cloud-oauth2)** 等一批 Spring Cloud / OAuth2 脚手架
+- 沉淀了 **[spring-cloud-oauth2](https://github.com/ty1972873004/spring-cloud-oauth2)** —— Spring Cloud OAuth2 微服务认证授权脚手架
 
 ## 精选项目
 
@@ -24,14 +23,7 @@
 | :--- | :--- | :--- |
 | **[agentverdict](https://github.com/ty1972873004/agentverdict)** | 给 AI coding agent 的改动出一份十秒能读完的验收回执：改了什么、是否越界、验证了什么 | `TypeScript` `CLI` `GitHub Actions` |
 | **[pocketclaude](https://github.com/ty1972873004/pocketclaude)** | 装在口袋里的远程 AI 编程终端：Flutter 客户端 + Go Agent + 中继，扫码配对 | `Flutter` `Go` `E2E 加密` |
-| **[dsh-cuckoo](https://github.com/ty1972873004/dsh-cuckoo)** | 把 capy 的免费模型接进 DSH（DeepSeek Harness）：多账号路由、Cuko API 网关、管理面板 | `DSH Plugin` `Node.js` |
-| **[spring-cloud-oauth2](https://github.com/ty1972873004/spring-cloud-oauth2)** | Spring Cloud OAuth2 微服务认证授权脚手架 · ★ 6 | `Java` `Spring Cloud` |
-| **[spring-security-oauth2-demo](https://github.com/ty1972873004/spring-security-oauth2-demo)** | Spring Security OAuth2 实战示例 · ★ 3 | `Java` `OAuth2` |
-| **[spring-cloud-demo](https://github.com/ty1972873004/spring-cloud-demo)** | 结合博客文档的 Spring Cloud 演示工程 · ★ 1 · 5 forks | `Java` `Spring Cloud` |
-| **[easyShiro](https://github.com/ty1972873004/easyShiro)** | Shiro + Spring Boot + MyBatis 登录与权限管理（AOP 自定义注解鉴权） | `Java` `Shiro` |
-| **[ssm_dubbo](https://github.com/ty1972873004/ssm_dubbo)** | SSM + Dubbo 分布式开发脚手架 · ★ 4 | `Java` `Dubbo` |
-| **[routingDataSource](https://github.com/ty1972873004/routingDataSource)** | Spring MVC + MyBatis + Druid 动态数据源 · ★ 2 | `Java` `MyBatis` |
-| **[spring-cloud-config](https://github.com/ty1972873004/spring-cloud-config)** | Spring Cloud Config 配置中心实践 · ★ 1 | `Java` `Spring Cloud` |
+| **[spring-cloud-oauth2](https://github.com/ty1972873004/spring-cloud-oauth2)** | Spring Cloud OAuth2 微服务认证授权脚手架：认证服务、资源服务、注册中心与 Feign 调用 token 传递示例 · ★ 6 | `Java` `Spring Cloud` `OAuth2` |
 | **[diagram](https://github.com/ty1972873004/diagram)** | 架构图 / 时序图 / 流程图的 draw.io 存档 | `draw.io` |
 | **[iodraw-files](https://github.com/ty1972873004/iodraw-files)** | iodraw 在线绘图（流程图、思维导图、甘特图、白板）文件格式 | `Markdown` |
 
