@@ -117,7 +117,7 @@ def fetch_contributions(created_at):
 def fetch_languages(repos):
     totals = defaultdict(int)
     for repo in repos:
-        if repo["fork"] or repo["name"] == LOGIN:
+        if repo["fork"] or repo["name"] in (LOGIN, f"{LOGIN}.github.io"):
             continue
         try:
             langs = request(f"/repos/{LOGIN}/{repo['name']}/languages")
