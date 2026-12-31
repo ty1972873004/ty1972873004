@@ -61,11 +61,12 @@
       <text x="88" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748b">trazen@github: ~</text>
       <line x1="0" y1="42" x2="450" y2="42" stroke="#1e293b" stroke-width="1"/>
       <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5">
-        <text x="24" y="74" fill="#5eead4">$ gh repo list --active</text>
-        <text x="24" y="104" fill="#e2e8f0">agentverdict<tspan fill="#7c8aa0">   acceptance receipts for agents</tspan></text>
-        <text x="24" y="130" fill="#e2e8f0">pocketclaude<tspan fill="#7c8aa0">   control CLI from your pocket</tspan></text>
-        <text x="24" y="156" fill="#e2e8f0">spring-cloud-oauth2<tspan fill="#7c8aa0">  auth in microservices</tspan></text>
-        <text x="24" y="182" fill="#e2e8f0">iodraw-files<tspan fill="#7c8aa0">    diagram file formats</tspan></text>
+        <text x="24" y="72" fill="#5eead4">$ gh repo list --active</text>
+        <text x="24" y="96" fill="#e2e8f0">agentreceipt<tspan fill="#7c8aa0">       acceptance receipts for agents</tspan></text>
+        <text x="24" y="118" fill="#e2e8f0">dsh-agentreceipt<tspan fill="#7c8aa0">  receipts for DeepSeek Harness</tspan></text>
+        <text x="24" y="140" fill="#e2e8f0">pocketclaude<tspan fill="#7c8aa0">     control CLI from your pocket</tspan></text>
+        <text x="24" y="162" fill="#e2e8f0">spring-cloud-oauth2<tspan fill="#7c8aa0">  auth in microservices</tspan></text>
+        <text x="24" y="184" fill="#e2e8f0">iodraw-files<tspan fill="#7c8aa0">     diagram file formats</tspan></text>
         <text x="24" y="208" fill="#5eead4">$<tspan fill="#475569"> </tspan><tspan fill="#475569">▌</tspan></text>
       </g>
     </g>
